@@ -1,3 +1,4 @@
+
 import { getPlaceholderImage } from './placeholder-images';
 
 export type Service = {
@@ -28,8 +29,8 @@ export const services: Service[] = [
   {
     id: 1,
     name: 'Home Deep Cleaning',
-    description: 'Complete home cleaning service for a sparkling finish.',
-    price: 499,
+    description: 'Complete home cleaning service for a sparkling finish. Includes kitchen, bathroom, and bedroom cleaning.',
+    price: 4999,
     rating: 4.8,
     image: getPlaceholderImage('service-cleaner'),
     dataAiHint: 'home cleaning',
@@ -40,8 +41,8 @@ export const services: Service[] = [
   {
     id: 2,
     name: 'Leaky Pipe Repair',
-    description: 'Quick and reliable plumbing services for leaky pipes.',
-    price: 399,
+    description: 'Quick and reliable plumbing services for leaky pipes, clogged drains, and faucet installations.',
+    price: 799,
     rating: 4.5,
     image: getPlaceholderImage('service-plumber'),
     dataAiHint: 'plumber fixing',
@@ -50,111 +51,143 @@ export const services: Service[] = [
   },
   {
     id: 3,
-    name: 'Event Photography',
-    description: 'Professional photography for your special events.',
-    price: 299,
+    name: 'Wedding Photography',
+    description: 'Professional photography for weddings, pre-wedding shoots, and other special events.',
+    price: 25000,
     rating: 4.9,
     image: getPlaceholderImage('service-photographer'),
-    dataAiHint: 'camera person',
+    dataAiHint: 'wedding photography',
     category: 'Photography',
-    providerName: 'Lens Queen',
+    providerName: 'Lens Queen Studios',
     featured: true,
   },
   {
     id: 4,
     name: 'Custom Website Design',
-    description: 'Bespoke website design to represent your brand online.',
-    price: 599,
+    description: 'Bespoke e-commerce and business website design to represent your brand online.',
+    price: 45000,
     rating: 4.9,
     image: getPlaceholderImage('service-web-design'),
     dataAiHint: 'web design code',
     category: 'Web Design',
-    providerName: 'DevWorks',
+    providerName: 'DevWorks India',
   },
   {
     id: 5,
     name: 'Personal Fitness Training',
-    description: 'One-on-one fitness training to achieve your health goals.',
-    price: 699,
+    description: 'One-on-one fitness training at home or online to achieve your health and weight loss goals.',
+    price: 1500,
     rating: 4.7,
     image: getPlaceholderImage('service-fitness'),
     dataAiHint: 'fitness training',
     category: 'Fitness',
-    providerName: 'FitLife',
+    providerName: 'FitLife India',
     featured: true,
   },
   {
     id: 6,
-    name: 'Math Tutoring',
-    description: 'Expert math tutoring for all levels.',
-    price: 349,
+    name: 'CBSE Math Tutoring',
+    description: 'Expert math tutoring for students from Class 8 to 12 (CBSE board). Online and offline classes available.',
+    price: 800,
     rating: 4.8,
     image: getPlaceholderImage('service-tutoring'),
     dataAiHint: 'tutoring session',
     category: 'Tutoring',
     providerName: 'Smart Start Tutors',
   },
+    {
+    id: 7,
+    name: 'AC Service & Repair',
+    description: 'Complete AC servicing, gas refilling, and repair for all brands and models.',
+    price: 599,
+    rating: 4.6,
+    image: getPlaceholderImage('service-ac-repair'),
+    dataAiHint: 'AC repair',
+    category: 'Electrical',
+    providerName: 'CoolBreeze Services',
+  },
+  {
+    id: 8,
+    name: 'Interior Painting',
+    description: 'Professional interior wall painting services with color consultation and premium paints.',
+    price: 25,
+    rating: 4.7,
+    image: getPlaceholderImage('service-painting'),
+    dataAiHint: 'wall painting',
+    category: 'Renovation',
+    providerName: 'ColorMyHome',
+  }
 ];
 
 export const providers: Provider[] = [
   {
     id: 1,
-    name: 'Rakesh Patel',
+    name: 'Rakesh Kumar Patel',
     service: 'Electrician',
-    experience: '5 years',
+    experience: '10 years',
     rating: 4.9,
     image: getPlaceholderImage('provider-rakesh'),
-    dataAiHint: 'man portrait',
-    bio: 'Rakesh is a certified electrician with over 5 years of experience in residential and commercial wiring. He is known for his attention to detail and commitment to safety.'
+    dataAiHint: 'indian man',
+    bio: 'Rakesh is a government-certified senior electrician with over 10 years of experience in residential and commercial wiring in the Delhi NCR region. He specializes in safe installations, fault detection, and inverter setups.'
   },
   {
     id: 2,
     name: 'Sunil Mehta',
     service: 'Plumber',
-    experience: '4 years',
+    experience: '8 years',
     rating: 4.6,
     image: getPlaceholderImage('provider-sunil'),
-    dataAiHint: 'man portrait',
-    bio: 'Sunil is a reliable plumber who can handle everything from leaky faucets to major pipe installations. Customers appreciate his quick response times and professional service.'
+    dataAiHint: 'indian man',
+    bio: 'Based in Mumbai, Sunil is a highly reliable plumber who can handle everything from leaky faucets to major pipeline installations for new constructions. Customers appreciate his quick response times and professional service.'
   },
   {
     id: 3,
     name: 'Anjali Verma',
-    service: 'Cleaner',
-    experience: '3 years',
+    service: 'Home Cleaning',
+    experience: '5 years',
     rating: 4.8,
     image: getPlaceholderImage('provider-anjali'),
-    dataAiHint: 'woman portrait',
-    bio: 'Anjali leads a team of professional cleaners dedicated to making your space spotless. They use eco-friendly products and have an eye for detail.'
+    dataAiHint: 'indian woman',
+    bio: 'Anjali leads a team of professional cleaners in Bangalore dedicated to making your space spotless. They use eco-friendly products and are trained in deep cleaning techniques for homes and offices.'
   },
   {
     id: 4,
     name: 'Deepak Singh',
     service: 'Carpenter',
-    experience: '8 years',
+    experience: '15 years',
     rating: 4.9,
     image: getPlaceholderImage('provider-deepak'),
-    dataAiHint: 'man portrait',
-    bio: 'With 8 years of craftsmanship, Deepak creates beautiful custom furniture and handles all types of carpentry repairs with precision and skill.'
+    dataAiHint: 'indian man',
+    bio: 'With 15 years of craftsmanship, Deepak is a master carpenter from Jaipur. He creates beautiful custom furniture and handles all types of wood repairs with precision and traditional skill.'
   },
    {
     id: 5,
     name: 'Priya Sharma',
-    service: 'Painter',
-    experience: '6 years',
+    service: 'Wall Painter',
+    experience: '7 years',
     rating: 4.7,
     image: getPlaceholderImage('provider-priya'),
-    dataAiHint: 'woman portrait',
-    bio: 'Priya is a professional painter who transforms spaces with color. She has a keen eye for design and ensures a flawless finish every time.'
+    dataAiHint: 'indian woman',
+    bio: 'Priya is a professional painter based in Pune who transforms spaces with color. She offers color consultation services and ensures a flawless, long-lasting finish every time.'
   },
+  {
+    id: 6,
+    name: 'Vikram Choudhary',
+    service: 'Web Developer',
+    experience: '6 years',
+    rating: 4.9,
+    image: getPlaceholderImage('provider-vikram'),
+    dataAiHint: 'indian man',
+    bio: 'Vikram is a full-stack developer with expertise in creating stunning e-commerce and business websites. He is proficient in modern technologies and helps businesses grow their online presence.'
+  }
 ];
 
 export const categories = [
-  { name: 'Plumbing', tagline: 'Fix leaks and drips.', image: getPlaceholderImage('category-plumbing'), dataAiHint: 'plumbing wrench' },
+  { name: 'Plumbing', tagline: 'Fix leaks & drips.', image: getPlaceholderImage('category-plumbing'), dataAiHint: 'plumbing wrench' },
   { name: 'Tutoring', tagline: 'Excel in academics.', image: getPlaceholderImage('category-tutoring'), dataAiHint: 'teacher books' },
   { name: 'Cleaning', tagline: 'Sparkling clean homes.', image: getPlaceholderImage('category-cleaning'), dataAiHint: 'cleaning supplies' },
-  { name: 'Photography', tagline: 'Capture moments.', image: getPlaceholderImage('category-photography'), dataAiHint: 'camera lens' },
-  { name: 'Web Design', tagline: 'Modern websites.', image: getPlaceholderImage('category-web-design'), dataAiHint: 'code screen' },
+  { name: 'Photography', tagline: 'Capture memories.', image: getPlaceholderImage('category-photography'), dataAiHint: 'camera lens' },
+  { name: 'Web Design', tagline: 'Build your website.', image: getPlaceholderImage('category-web-design'), dataAiHint: 'code screen' },
   { name: 'Electrical', tagline: 'Safe & certified.', image: getPlaceholderImage('category-electrical'), dataAiHint: 'electrical wire' },
   { name: 'Fitness', tagline: 'Achieve your goals.', image: getPlaceholderImage('category-fitness'), dataAiHint: 'dumbbell weight' },
   { name: 'All Services', tagline: 'Explore everything.', image: getPlaceholderImage('category-all-services'), dataAiHint: 'service award' },
@@ -162,27 +195,27 @@ export const categories = [
 
 export const testimonials = [
     {
-        quote: "JustCall made it so easy to find a reliable plumber. The service was quick, professional, and affordable. I'll definitely be using this app again!",
-        name: "Sarah L.",
-        location: "Mumbai",
+        quote: "JustCall made it so easy to find a reliable plumber in Mumbai. The service was quick, professional, and very affordable. I will definitely use this app again!",
+        name: "Aarav Sharma",
+        location: "Mumbai, Maharashtra",
         image: getPlaceholderImage('testimonial-1'),
-        dataAiHint: "woman portrait",
+        dataAiHint: "indian man",
         rating: 5,
     },
     {
-        quote: "I needed an electrician urgently, and JustCall connected me with a great one in minutes. The platform is super intuitive and easy to use.",
-        name: "Amit R.",
-        location: "Delhi",
+        quote: "I needed an electrician urgently in Delhi, and JustCall connected me with a great one in minutes. The platform is super intuitive and the provider was verified and skilled.",
+        name: "Ishita Gupta",
+        location: "New Delhi, Delhi",
         image: getPlaceholderImage('testimonial-2'),
-        dataAiHint: "man portrait",
+        dataAiHint: "indian woman",
         rating: 5,
     },
     {
-        quote: "The cleaning service I booked was exceptional. The team was thorough and professional. The booking process was seamless. Highly recommended!",
-        name: "Priya K.",
-        location: "Bangalore",
+        quote: "The home cleaning service I booked in Bangalore was exceptional. The team was thorough and professional. The booking process was seamless. Highly recommended!",
+        name: "Priya Krishnan",
+        location: "Bangalore, Karnataka",
         image: getPlaceholderImage('testimonial-3'),
-        dataAiHint: "woman portrait",
+        dataAiHint: "indian woman",
         rating: 4,
     }
 ];
@@ -191,44 +224,46 @@ export const howItWorks = [
     {
         step: 1,
         title: "Search for a Service",
-        description: "Browse categories or use the search bar to find the professional you need.",
+        description: "Browse categories or use the search bar to find the professional you need in your city.",
     },
     {
         step: 2,
         title: "Check Profiles & Reviews",
-        description: "Compare provider profiles, ratings, and customer reviews to make an informed choice.",
+        description: "Compare provider profiles, ratings, and real customer reviews to make an informed choice.",
     },
     {
         step: 3,
-        title: "Book & Pay Online",
-        description: "Select a time that works for you and securely pay for your service online.",
+        title: "Book & Pay Securely",
+        description: "Select a time that works for you and securely pay for your service using UPI, cards, or net banking.",
     },
     {
         step: 4,
         title: "Rate & Review",
-        description: "After the service is complete, leave a rating and review to help the community.",
+        description: "After the service is complete, leave a rating and review to help our community grow.",
     }
 ];
 
 export const faqs = [
   {
-    question: "How do I book a service?",
-    answer: "Simply search for the service you need, browse through the list of available providers, check their profiles and reviews, and then click 'Book Now'. You can select a date and time that is convenient for you and pay securely online.",
+    question: "How do I book a service on JustCall?",
+    answer: "Simply search for the service you need, browse through the list of available providers in your area, check their profiles and reviews, and then click 'Book Now'. You can select a date and time that is convenient for you and pay securely online using various payment methods.",
   },
   {
     question: "Is there a cancellation policy?",
-    answer: "Yes, there is a cancellation policy. You can cancel your booking up to 24 hours before the scheduled service time for a full refund. Cancellations made within 24 hours of the service may be subject to a fee. Please check the provider's specific policy on their profile.",
+    answer: "Yes, each provider has their own cancellation policy. Generally, you can cancel your booking up to 24 hours before the scheduled service time for a full refund. Cancellations made within 24 hours may be subject to a fee. Please check the provider's specific policy on their profile page.",
   },
   {
     question: "How are service providers verified?",
-    answer: "We take your safety and satisfaction seriously. All our service providers go through a rigorous verification process, which includes background checks, reference checks, and verification of their qualifications and licenses. We also monitor customer reviews to ensure high standards are maintained.",
+    answer: "We take your safety and satisfaction very seriously. All our service providers go through a rigorous verification process, which includes background checks, ID verification (Aadhaar/PAN), and validation of their qualifications and licenses. We also constantly monitor customer reviews to ensure high standards are maintained.",
   },
   {
     question: "What payment methods are supported?",
-    answer: "We support a variety of payment methods for your convenience, including credit/debit cards, net banking, and popular digital wallets. All transactions are securely processed through our encrypted payment gateway.",
+    answer: "We support a variety of payment methods for your convenience, including all major Credit/Debit Cards, Net Banking, UPI (GPay, PhonePe, Paytm), and popular digital wallets. All transactions are securely processed through our encrypted payment gateway.",
   },
 ];
 
 export const locations = [
-  "Mumbai", "Delhi", "Bangalore", "Kolkata", "Chennai", "Hyderabad", "Pune", "Ahmedabad"
+  "Mumbai", "Delhi", "Bangalore", "Kolkata", "Chennai", "Hyderabad", "Pune", "Ahmedabad", "Jaipur", "Lucknow", "Chandigarh"
 ];
+
+    

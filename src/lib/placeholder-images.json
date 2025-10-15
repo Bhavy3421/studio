@@ -26,9 +26,9 @@
     },
     {
       "id": "service-photographer",
-      "description": "A photographer holding a camera.",
-      "imageUrl": "https://images.unsplash.com/photo-1502982720700-b8f04a57f433?w=600&h=400&q=80",
-      "imageHint": "camera person"
+      "description": "A photographer at an Indian wedding.",
+      "imageUrl": "https://images.unsplash.com/photo-1607958999189-05a8f566314a?w=600&h=400&q=80",
+      "imageHint": "wedding photography"
     },
     {
       "id": "service-web-design",
@@ -38,8 +38,8 @@
     },
     {
       "id": "service-fitness",
-      "description": "A person lifting weights in a gym.",
-      "imageUrl": "https://images.unsplash.com/photo-1581009137042-c552e485697a?w=600&h=400&q=80",
+      "description": "A person doing yoga.",
+      "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&h=400&q=80",
       "imageHint": "fitness training"
     },
     {
@@ -49,34 +49,52 @@
       "imageHint": "tutoring session"
     },
     {
+      "id": "service-ac-repair",
+      "description": "A technician repairing an air conditioner.",
+      "imageUrl": "https://images.unsplash.com/photo-1620953932789-9024a5687588?w=600&h=400&q=80",
+      "imageHint": "AC repair"
+    },
+    {
+      "id": "service-painting",
+      "description": "A person painting an interior wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1528460033278-a6ba57020470?w=600&h=400&q=80",
+      "imageHint": "wall painting"
+    },
+    {
       "id": "provider-rakesh",
       "description": "Portrait of Rakesh Patel",
-      "imageUrl": "https://randomuser.me/api/portraits/men/11.jpg",
-      "imageHint": "man portrait"
+      "imageUrl": "https://randomuser.me/api/portraits/men/1.jpg",
+      "imageHint": "indian man"
     },
     {
       "id": "provider-sunil",
       "description": "Portrait of Sunil Mehta",
-      "imageUrl": "https://randomuser.me/api/portraits/men/22.jpg",
-      "imageHint": "man portrait"
+      "imageUrl": "https://randomuser.me/api/portraits/men/2.jpg",
+      "imageHint": "indian man"
     },
     {
       "id": "provider-anjali",
       "description": "Portrait of Anjali Verma",
-      "imageUrl": "https://randomuser.me/api/portraits/women/44.jpg",
-      "imageHint": "woman portrait"
+      "imageUrl": "https://randomuser.me/api/portraits/women/1.jpg",
+      "imageHint": "indian woman"
     },
     {
       "id": "provider-deepak",
       "description": "Portrait of Deepak Singh",
-      "imageUrl": "https://randomuser.me/api/portraits/men/33.jpg",
-      "imageHint": "man portrait"
+      "imageUrl": "https://randomuser.me/api/portraits/men/3.jpg",
+      "imageHint": "indian man"
     },
     {
       "id": "provider-priya",
       "description": "Portrait of Priya Sharma",
-      "imageUrl": "https://randomuser.me/api/portraits/women/55.jpg",
-      "imageHint": "woman portrait"
+      "imageUrl": "https://randomuser.me/api/portraits/women/2.jpg",
+      "imageHint": "indian woman"
+    },
+    {
+      "id": "provider-vikram",
+      "description": "Portrait of Vikram Choudhary",
+      "imageUrl": "https://randomuser.me/api/portraits/men/4.jpg",
+      "imageHint": "indian man"
     },
     {
       "id": "user-avatar",
@@ -86,21 +104,21 @@
     },
     {
       "id": "testimonial-1",
-      "description": "Testimonial user 1",
-      "imageUrl": "https://randomuser.me/api/portraits/women/34.jpg",
-      "imageHint": "woman portrait"
+      "description": "Testimonial user Aarav Sharma",
+      "imageUrl": "https://randomuser.me/api/portraits/men/34.jpg",
+      "imageHint": "indian man"
     },
     {
       "id": "testimonial-2",
-      "description": "Testimonial user 2",
-      "imageUrl": "https://randomuser.me/api/portraits/men/45.jpg",
-      "imageHint": "man portrait"
+      "description": "Testimonial user Ishita Gupta",
+      "imageUrl": "https://randomuser.me/api/portraits/women/45.jpg",
+      "imageHint": "indian woman"
     },
     {
       "id": "testimonial-3",
-      "description": "Testimonial user 3",
+      "description": "Testimonial user Priya Krishnan",
       "imageUrl": "https://randomuser.me/api/portraits/women/46.jpg",
-      "imageHint": "woman portrait"
+      "imageHint": "indian woman"
     },
     {
       "id": "category-plumbing",
