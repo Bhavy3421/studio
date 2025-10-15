@@ -1,10 +1,11 @@
+
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'JustCall',
-  description: 'Find and book local services',
+  title: 'JustCall - Manage Your Calls Effortlessly',
+  description: 'Track, analyze, and automate your calls in one platform.',
 };
 
 export default function RootLayout({
