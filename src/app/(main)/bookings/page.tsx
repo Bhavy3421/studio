@@ -14,9 +14,31 @@ import {
 import { Badge } from '@/components/ui/badge';
 import { Trash2, Briefcase } from 'lucide-react';
 import Link from 'next/link';
+import { useEffect, useState } from 'react';
+
+type FormattedBooking = {
+  service: {
+    id: number;
+    name: string;
+    price: number;
+  };
+  date: string;
+  status: 'Pending' | 'Completed';
+};
 
 export default function BookingsPage() {
   const { bookings, removeBooking, isAuthenticated } = useApp();
+  const [formattedBookings, setFormattedBookings] = useState<FormattedBooking[]>([]);
+
+  useEffect(() => {
+    // Format dates on the client to avoid hydration mismatch
+    setFormattedBookings(
+      bookings.map(booking => ({
+        ...booking,
+        date: new Date(booking.date).toLocaleDateString(),
+      }))
+    );
+  }, [bookings]);
 
   if (!isAuthenticated) {
      return (
@@ -46,7 +68,7 @@ export default function BookingsPage() {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          {bookings.length > 0 ? (
+          {formattedBookings.length > 0 ? (
             <Table>
               <TableHeader>
                 <TableRow>
@@ -58,10 +80,10 @@ export default function BookingsPage() {
                 </TableRow>
               </TableHeader>
               <TableBody>
-                {bookings.map((booking) => (
+                {formattedBookings.map((booking) => (
                   <TableRow key={booking.service.id}>
                     <TableCell className="font-medium">{booking.service.name}</TableCell>
-                    <TableCell>{new Date(booking.date).toLocaleDateString()}</TableCell>
+                    <TableCell>{booking.date}</TableCell>
                     <TableCell>
                       <Badge variant={booking.status === 'Completed' ? 'default' : 'secondary'}>
                         {booking.status}
