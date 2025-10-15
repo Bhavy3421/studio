@@ -41,16 +41,15 @@ export function Header() {
   }, []);
 
   const navLinks = [
-    { href: '/services', label: 'Services' },
-    { href: '/providers', label: 'Providers' },
-    { href: '/bookings', label: 'My Bookings' },
+    { href: '#categories', label: 'Categories' },
+    { href: '#services', label: 'Popular Services' },
+    { href: '#how-it-works', label: 'How It Works' },
+    { href: '#faq', label: 'FAQ' },
+    { href: '#contact', label: 'Contact' },
   ];
 
   return (
     <motion.header 
-      initial={{ y: -100 }}
-      animate={{ y: 0 }}
-      transition={{ duration: 0.5 }}
       className={cn(
         "sticky top-0 z-50 w-full transition-all duration-300",
         isScrolled ? "bg-background/80 backdrop-blur-lg border-b" : "bg-transparent"
@@ -68,8 +67,7 @@ export function Header() {
               key={link.href}
               href={link.href}
               className={cn(
-                'transition-colors font-medium text-muted-foreground hover:text-primary',
-                pathname === link.href ? 'text-primary' : ''
+                'transition-colors font-medium text-muted-foreground hover:text-primary'
               )}
             >
               {link.label}
@@ -105,6 +103,13 @@ export function Header() {
                     <span>Profile</span>
                   </Link>
                 </DropdownMenuItem>
+                 <DropdownMenuItem asChild>
+                  <Link href="/bookings">
+                    <Briefcase className="mr-2 h-4 w-4" />
+                    <span>My Bookings</span>
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuSeparator />
                 <DropdownMenuItem onClick={logout}>
                   <LogOut className="mr-2 h-4 w-4" />
                   <span>Log out</span>
@@ -112,9 +117,14 @@ export function Header() {
               </DropdownMenuContent>
             </DropdownMenu>
           ) : (
-            <Button asChild>
-              <Link href="/login">Login</Link>
-            </Button>
+             <div className="hidden sm:flex items-center gap-2">
+                <Button variant="ghost" asChild>
+                  <Link href="/login">Login</Link>
+                </Button>
+                <Button asChild>
+                  <Link href="/login">Sign Up</Link>
+                </Button>
+            </div>
           )}
 
           <div className="md:hidden">
@@ -138,8 +148,7 @@ export function Header() {
                           <Link
                             href={link.href}
                             className={cn(
-                              'text-lg font-medium text-muted-foreground hover:text-primary transition-colors',
-                              pathname === link.href && 'text-primary'
+                              'text-lg font-medium text-muted-foreground hover:text-primary transition-colors'
                             )}
                           >
                             {link.label}
@@ -147,6 +156,20 @@ export function Header() {
                         </SheetClose>
                       ))}
                     </nav>
+                    {!isAuthenticated && (
+                        <div className="mt-auto border-t pt-6 flex flex-col gap-4">
+                             <SheetClose asChild>
+                                <Button variant="outline" asChild>
+                                    <Link href="/login">Login</Link>
+                                </Button>
+                            </SheetClose>
+                            <SheetClose asChild>
+                                <Button asChild>
+                                    <Link href="/login">Sign Up</Link>
+                                </Button>
+                            </SheetClose>
+                        </div>
+                    )}
                  </div>
               </SheetContent>
             </Sheet>

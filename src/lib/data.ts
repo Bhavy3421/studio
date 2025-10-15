@@ -1,3 +1,4 @@
+
 import { getPlaceholderImage } from './placeholder-images';
 
 export type Service = {
@@ -9,6 +10,8 @@ export type Service = {
   image: string;
   dataAiHint: string;
   category: string;
+  providerName: string;
+  featured?: boolean;
 };
 
 export type Provider = {
@@ -25,63 +28,72 @@ export type Provider = {
 export const services: Service[] = [
   {
     id: 1,
-    name: 'Electrician',
-    description: 'Wiring, repair, installation — expert local electricians.',
+    name: 'Home Deep Cleaning',
+    description: 'Complete home cleaning service for a sparkling finish.',
     price: 499,
     rating: 4.8,
-    image: getPlaceholderImage('service-electrician'),
-    dataAiHint: 'electrician services',
-    category: 'Home Repair',
+    image: getPlaceholderImage('service-cleaner'),
+    dataAiHint: 'home cleaning',
+    category: 'Cleaning',
+    providerName: 'Sparkle Clean Co.',
+    featured: true,
   },
   {
     id: 2,
-    name: 'Plumber',
-    description: 'Pipe fixing, tap replacement, water leak repair.',
+    name: 'Leaky Pipe Repair',
+    description: 'Quick and reliable plumbing services for leaky pipes.',
     price: 399,
     rating: 4.5,
     image: getPlaceholderImage('service-plumber'),
     dataAiHint: 'plumber fixing',
-    category: 'Maintenance',
+    category: 'Plumbing',
+    providerName: 'Aqua-Fix Plumbing',
   },
   {
     id: 3,
-    name: 'Cleaner',
-    description: 'Professional home and office cleaning services.',
+    name: 'Event Photography',
+    description: 'Professional photography for your special events.',
     price: 299,
-    rating: 4.6,
-    image: getPlaceholderImage('service-cleaner'),
-    dataAiHint: 'home cleaning',
-    category: 'Cleaning',
+    rating: 4.9,
+    image: getPlaceholderImage('service-photographer'),
+    dataAiHint: 'camera person',
+    category: 'Photography',
+    providerName: 'Lens Queen',
+    featured: true,
   },
   {
     id: 4,
-    name: 'Carpenter',
-    description: 'Custom furniture, repairs, and wood installations.',
+    name: 'Custom Website Design',
+    description: 'Bespoke website design to represent your brand online.',
     price: 599,
     rating: 4.9,
-    image: getPlaceholderImage('service-carpenter'),
-    dataAiHint: 'carpenter wood',
-    category: 'Home Repair',
+    image: getPlaceholderImage('service-web-design'),
+    dataAiHint: 'web design code',
+    category: 'Web Design',
+    providerName: 'DevWorks',
   },
   {
     id: 5,
-    name: 'Painter',
-    description: 'Interior and exterior painting for a fresh new look.',
+    name: 'Personal Fitness Training',
+    description: 'One-on-one fitness training to achieve your health goals.',
     price: 699,
     rating: 4.7,
-    image: getPlaceholderImage('service-painter'),
-    dataAiHint: 'wall painting',
-    category: 'Renovation',
+    image: getPlaceholderImage('service-fitness'),
+    dataAiHint: 'fitness training',
+    category: 'Fitness',
+    providerName: 'FitLife',
+    featured: true,
   },
   {
     id: 6,
-    name: 'Gardener',
-    description: 'Lawn care, landscaping, and garden maintenance.',
+    name: 'Math Tutoring',
+    description: 'Expert math tutoring for all levels.',
     price: 349,
     rating: 4.8,
-    image: getPlaceholderImage('service-gardener'),
-    dataAiHint: 'gardening service',
-    category: 'Outdoor',
+    image: getPlaceholderImage('service-tutoring'),
+    dataAiHint: 'tutoring session',
+    category: 'Tutoring',
+    providerName: 'Smart Start Tutors',
   },
 ];
 
@@ -139,12 +151,14 @@ export const providers: Provider[] = [
 ];
 
 export const categories = [
-  { name: 'Home Repair', image: getPlaceholderImage('category-home-repair'), dataAiHint: 'repair tools' },
-  { name: 'Cleaning', image: getPlaceholderImage('category-cleaning'), dataAiHint: 'cleaning supplies' },
-  { name: 'Renovation', image: getPlaceholderImage('category-renovation'), dataAiHint: 'paint brush' },
-  { name: 'Maintenance', image: getPlaceholderImage('category-maintenance'), dataAiHint: 'tools wrench' },
-  { name: 'Outdoor', image: getPlaceholderImage('category-outdoor'), dataAiHint: 'gardening tools' },
-  { name: 'All Services', image: getPlaceholderImage('category-all-services'), dataAiHint: 'service award' },
+  { name: 'Plumbing', tagline: 'Fix leaks and drips.', image: getPlaceholderImage('category-plumbing'), dataAiHint: 'plumbing wrench' },
+  { name: 'Tutoring', tagline: 'Excel in academics.', image: getPlaceholderImage('category-tutoring'), dataAiHint: 'teacher books' },
+  { name: 'Cleaning', tagline: 'Sparkling clean homes.', image: getPlaceholderImage('category-cleaning'), dataAiHint: 'cleaning supplies' },
+  { name: 'Photography', tagline: 'Capture moments.', image: getPlaceholderImage('category-photography'), dataAiHint: 'camera lens' },
+  { name: 'Web Design', tagline: 'Modern websites.', image: getPlaceholderImage('category-web-design'), dataAiHint: 'code screen' },
+  { name: 'Electrical', tagline: 'Safe & certified.', image: getPlaceholderImage('category-electrical'), dataAiHint: 'electrical wire' },
+  { name: 'Fitness', tagline: 'Achieve your goals.', image: getPlaceholderImage('category-fitness'), dataAiHint: 'dumbbell weight' },
+  { name: 'All Services', tagline: 'Explore everything.', image: getPlaceholderImage('category-all-services'), dataAiHint: 'service award' },
 ];
 
 export const testimonials = [
@@ -153,35 +167,69 @@ export const testimonials = [
         name: "Sarah L.",
         location: "Mumbai",
         image: getPlaceholderImage('testimonial-1'),
-        dataAiHint: "woman portrait"
+        dataAiHint: "woman portrait",
+        rating: 5,
     },
     {
-        quote: "I needed an electrician urgently, and JustCall connected me with a great one in minutes. The 3D-style interface is also super cool and modern.",
+        quote: "I needed an electrician urgently, and JustCall connected me with a great one in minutes. The platform is super intuitive and easy to use.",
         name: "Amit R.",
         location: "Delhi",
         image: getPlaceholderImage('testimonial-2'),
-        dataAiHint: "man portrait"
+        dataAiHint: "man portrait",
+        rating: 5,
     },
     {
         quote: "The cleaning service I booked was exceptional. The team was thorough and professional. The booking process was seamless. Highly recommended!",
         name: "Priya K.",
         location: "Bangalore",
         image: getPlaceholderImage('testimonial-3'),
-        dataAiHint: "woman portrait"
+        dataAiHint: "woman portrait",
+        rating: 4,
     }
 ];
 
-export const whyChooseUsItems = [
+export const howItWorks = [
     {
-        title: "Trusted Professionals",
-        description: "We verify every service provider to ensure you get the best and most reliable experts.",
+        step: 1,
+        title: "Search for a Service",
+        description: "Browse categories or use the search bar to find the professional you need.",
     },
     {
-        title: "Transparent Pricing",
-        description: "No hidden fees. Know the price upfront before you book any service.",
+        step: 2,
+        title: "Check Profiles & Reviews",
+        description: "Compare provider profiles, ratings, and customer reviews to make an informed choice.",
     },
     {
-        title: "Seamless Booking",
-        description: "Book any service in just a few clicks with our easy-to-use platform.",
+        step: 3,
+        title: "Book & Pay Online",
+        description: "Select a time that works for you and securely pay for your service online.",
+    },
+    {
+        step: 4,
+        title: "Rate & Review",
+        description: "After the service is complete, leave a rating and review to help the community.",
     }
+];
+
+export const faqs = [
+  {
+    question: "How do I book a service?",
+    answer: "Simply search for the service you need, browse through the list of available providers, check their profiles and reviews, and then click 'Book Now'. You can select a date and time that is convenient for you and pay securely online.",
+  },
+  {
+    question: "Is there a cancellation policy?",
+    answer: "Yes, there is a cancellation policy. You can cancel your booking up to 24 hours before the scheduled service time for a full refund. Cancellations made within 24 hours of the service may be subject to a fee. Please check the provider's specific policy on their profile.",
+  },
+  {
+    question: "How are service providers verified?",
+    answer: "We take your safety and satisfaction seriously. All our service providers go through a rigorous verification process, which includes background checks, reference checks, and verification of their qualifications and licenses. We also monitor customer reviews to ensure high standards are maintained.",
+  },
+  {
+    question: "What payment methods are supported?",
+    answer: "We support a variety of payment methods for your convenience, including credit/debit cards, net banking, and popular digital wallets. All transactions are securely processed through our encrypted payment gateway.",
+  },
+];
+
+export const locations = [
+  "Mumbai", "Delhi", "Bangalore", "Kolkata", "Chennai", "Hyderabad", "Pune", "Ahmedabad"
 ];

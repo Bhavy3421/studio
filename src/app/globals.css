@@ -30,7 +30,7 @@
   .dark {
     --background: 224 71% 4%; /* dark grey */
     --foreground: 213 31% 91%; /* almost white */
-    --card: 224 71% 4%;
+    --card: 224 71% 9%;
     --card-foreground: 213 31% 91%;
     --popover: 224 71% 4%;
     --popover-foreground: 213 31% 91%;

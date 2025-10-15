@@ -1,6 +1,12 @@
 {
   "placeholderImages": [
     {
+      "id": "hero-background",
+      "description": "A collage of service professionals at work",
+      "imageUrl": "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=2070&auto=format&fit=crop",
+      "imageHint": "professionals working"
+    },
+    {
       "id": "service-electrician",
       "description": "An electrician working on a fuse box.",
       "imageUrl": "https://images.unsplash.com/photo-1603791452906-bd07b1f66d2b?w=600&h=400&q=80",
@@ -15,26 +21,32 @@
     {
       "id": "service-cleaner",
       "description": "A person professionally cleaning a home.",
-      "imageUrl": "https://images.unsplash.com/photo-1601597111292-2fce9f52b5f3?w=600&h=400&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1583947215259-38e34be8751f?w=600&h=400&q=80",
       "imageHint": "home cleaning"
     },
     {
-      "id": "service-carpenter",
-      "description": "A carpenter measuring a piece of wood.",
-      "imageUrl": "https://images.unsplash.com/photo-1595814465497-8459c27f422e?w=600&h=400&q=80",
-      "imageHint": "carpenter wood"
+      "id": "service-photographer",
+      "description": "A photographer holding a camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1502982720700-b8f04a57f433?w=600&h=400&q=80",
+      "imageHint": "camera person"
     },
     {
-      "id": "service-painter",
-      "description": "A painter applying a coat of white paint to a wall.",
-      "imageUrl": "https://images.unsplash.com/photo-1558431382-27e3d3148a27?w=600&h=400&q=80",
-      "imageHint": "wall painting"
+      "id": "service-web-design",
+      "description": "A laptop showing code for web design.",
+      "imageUrl": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=600&h=400&q=80",
+      "imageHint": "web design code"
     },
     {
-      "id": "service-gardener",
-      "description": "A gardener trimming hedges in a sunny garden.",
-      "imageUrl": "https://images.unsplash.com/photo-1556623334-a60039327918?w=600&h=400&q=80",
-      "imageHint": "gardening service"
+      "id": "service-fitness",
+      "description": "A person lifting weights in a gym.",
+      "imageUrl": "https://images.unsplash.com/photo-1581009137042-c552e485697a?w=600&h=400&q=80",
+      "imageHint": "fitness training"
+    },
+    {
+      "id": "service-tutoring",
+      "description": "A person tutoring a student.",
+      "imageUrl": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=600&h=400&q=80",
+      "imageHint": "tutoring session"
     },
     {
       "id": "provider-rakesh",
@@ -91,39 +103,51 @@
       "imageHint": "woman portrait"
     },
     {
-      "id": "category-home-repair",
-      "description": "Tools for home repair on a table.",
-      "imageUrl": "https://images.unsplash.com/photo-1518615456667-610113b395a1?w=400&h=400&q=80",
-      "imageHint": "repair tools"
+      "id": "category-plumbing",
+      "description": "Icon of a wrench for plumbing.",
+      "imageUrl": "https://picsum.photos/seed/plumbing-icon/64/64",
+      "imageHint": "plumbing wrench"
+    },
+    {
+      "id": "category-tutoring",
+      "description": "Icon of a book for tutoring.",
+      "imageUrl": "https://picsum.photos/seed/tutoring-icon/64/64",
+      "imageHint": "teacher books"
     },
     {
       "id": "category-cleaning",
-      "description": "Cleaning supplies including sprays and sponges.",
-      "imageUrl": "https://images.unsplash.com/photo-1583947215259-38e34be8751f?w=400&h=400&q=80",
+      "description": "Icon of a broom for cleaning.",
+      "imageUrl": "https://picsum.photos/seed/cleaning-icon/64/64",
       "imageHint": "cleaning supplies"
     },
     {
-      "id": "category-renovation",
-      "description": "Paint brush with blue paint.",
-      "imageUrl": "https://images.unsplash.com/photo-1581093593403-5e74c84a2443?w=400&h=400&q=80",
-      "imageHint": "paint brush"
+      "id": "category-photography",
+      "description": "Icon of a camera for photography.",
+      "imageUrl": "https://picsum.photos/seed/photo-icon/64/64",
+      "imageHint": "camera lens"
     },
     {
-      "id": "category-maintenance",
-      "description": "A set of wrenches and tools.",
-      "imageUrl": "https://images.unsplash.com/photo-1618866597593-5487042588ff?w=400&h=400&q=80",
-      "imageHint": "tools wrench"
+      "id": "category-web-design",
+      "description": "Icon of code brackets for web design.",
+      "imageUrl": "https://picsum.photos/seed/web-icon/64/64",
+      "imageHint": "code screen"
     },
     {
-      "id": "category-outdoor",
-      "description": "Gardening tools in a garden.",
-      "imageUrl": "https://images.unsplash.com/photo-1556623334-a60039327918?w=400&h=400&q=80",
-      "imageHint": "gardening tools"
+      "id": "category-electrical",
+      "description": "Icon of a lightning bolt for electrical.",
+      "imageUrl": "https://picsum.photos/seed/electric-icon/64/64",
+      "imageHint": "electrical wire"
+    },
+    {
+      "id": "category-fitness",
+      "description": "Icon of a dumbbell for fitness.",
+      "imageUrl": "https://picsum.photos/seed/fitness-icon/64/64",
+      "imageHint": "dumbbell weight"
     },
     {
       "id": "category-all-services",
-      "description": "A golden trophy for best service.",
-      "imageUrl": "https://images.unsplash.com/photo-1596701952878-8f352158b387?w=400&h=400&q=80",
+      "description": "Icon of a grid for all services.",
+      "imageUrl": "https://picsum.photos/seed/all-icon/64/64",
       "imageHint": "service award"
     }
   ]

@@ -13,22 +13,22 @@ export function Footer() {
   ];
 
   const footerLinks = [
-    { title: 'Company', links: [{label: 'About Us', href:'#'}, {label:'Careers', href:'#'}, {label:'Press', href:'#'}] },
-    { title: 'Services', links: [{label: 'Home Repair', href:'/services'}, {label:'Cleaning', href:'/services'}, {label:'Renovation', href:'/services'}] },
-    { title: 'Resources', links: [{label: 'Blog', href:'#'}, {label: 'Help Center', href:'#'}, {label: 'Contact Us', href:'#'}] },
+    { title: 'Company', links: [{label: 'About Us', href:'#'}, {label:'Careers', href:'#'}, {label:'Press', href:'#'}, {label: 'Contact Us', href:'#'}] },
+    { title: 'Services', links: [{label: 'Plumbing', href:'/services'}, {label:'Cleaning', href:'/services'}, {label:'Web Design', href:'/services'}, {label: 'Photography', href:'/services'}] },
+    { title: 'Legal', links: [{label: 'Privacy Policy', href:'#'}, {label: 'Terms of Service', href:'#'}] },
   ];
 
   return (
-    <footer className="bg-secondary/30 pt-20">
-      <div className="container mx-auto px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
-          <div className="lg:col-span-1">
+    <footer className="bg-secondary/30 border-t">
+      <div className="container mx-auto px-6 lg:px-8 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
+          <div className="lg:col-span-2">
             <Link href="/" className="flex items-center gap-2 text-2xl font-bold font-headline">
                 <Waves className="h-7 w-7 text-primary" />
                 JustCall
             </Link>
-            <p className="mt-4 text-muted-foreground">
-              Your one-stop solution for trusted home services.
+            <p className="mt-4 text-muted-foreground max-w-sm">
+              The easiest way to find and book trusted local service providers.
             </p>
              <div className="flex mt-6 space-x-4">
               {socialLinks.map((social, index) => (
@@ -53,17 +53,10 @@ export function Footer() {
               </ul>
             </div>
           ))}
-
-           <div>
-              <h3 className="font-headline font-semibold tracking-wider">Stay Updated</h3>
-              <p className="mt-4 text-muted-foreground">Subscribe to our newsletter for the latest news and offers.</p>
-              <form className="mt-4 flex gap-2">
-                <Input type="email" placeholder="Enter your email" className="bg-background/50"/>
-                <Button type="submit">Subscribe</Button>
-              </form>
-            </div>
         </div>
-        <div className="mt-12 py-8 border-t text-center text-muted-foreground text-sm">
+      </div>
+      <div className="bg-secondary/40">
+        <div className="container mx-auto px-6 lg:px-8 py-6 text-center text-muted-foreground text-sm">
           <p>&copy; {new Date().getFullYear()} JustCall. All Rights Reserved.</p>
         </div>
       </div>

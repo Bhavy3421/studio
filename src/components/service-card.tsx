@@ -1,3 +1,4 @@
+
 'use client';
 
 import { motion } from 'framer-motion';
@@ -22,7 +23,7 @@ export function ServiceCard({ service, index }: ServiceCardProps) {
       transition={{ duration: 0.5, delay: index * 0.1 }}
       whileHover={{ y: -8, transition: { type: 'spring', stiffness: 300 } }}
     >
-      <Card className="overflow-hidden bg-white/60 dark:bg-gray-950/60 backdrop-blur-lg h-full flex flex-col group transition-all duration-300 border border-gray-200 dark:border-gray-800 rounded-2xl shadow-md hover:shadow-xl hover:border-primary/30">
+      <Card className="overflow-hidden bg-card/50 h-full flex flex-col group transition-all duration-300 border-border rounded-2xl shadow-sm hover:shadow-xl hover:border-primary/30">
         <div className="relative w-full h-48 overflow-hidden">
           <Image
             src={service.image}
@@ -33,29 +34,34 @@ export function ServiceCard({ service, index }: ServiceCardProps) {
             data-ai-hint={service.dataAiHint}
           />
            <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+           {service.featured && (
+             <Badge className="absolute top-3 right-3" variant="default">Featured</Badge>
+           )}
         </div>
         <CardHeader>
-          <div className="flex justify-between items-start">
-            <CardTitle className="font-headline text-xl text-gray-800 dark:text-gray-100">{service.name}</CardTitle>
-            <div className="flex items-center gap-1 text-yellow-400">
-              <Star className="w-4 h-4 fill-current" />
-              <span className="font-bold text-gray-800 dark:text-gray-100">{service.rating}</span>
-            </div>
+          <CardTitle className="font-headline text-xl">{service.name}</CardTitle>
+          <div className="flex items-center gap-4 text-sm text-muted-foreground">
+            <span>{service.providerName}</span>
           </div>
-          <p className="text-sm text-gray-600 dark:text-gray-400 pt-1">{service.description}</p>
         </CardHeader>
         <CardContent className="flex-grow">
            <Badge variant="secondary">{service.category}</Badge>
         </CardContent>
-        <CardFooter className="flex justify-between items-center bg-gray-50 dark:bg-gray-900/50 p-4">
+        <CardFooter className="flex justify-between items-center bg-secondary/20 p-4">
+          <div className="flex items-center gap-1 text-yellow-400">
+            <Star className="w-5 h-5 fill-current" />
+            <span className="font-bold text-foreground">{service.rating}</span>
+          </div>
           <p className="text-lg font-semibold text-primary">
             ₹{service.price}
-            <span className="text-sm font-normal text-gray-500 dark:text-gray-400">/visit</span>
+            <span className="text-sm font-normal text-muted-foreground">/hr</span>
           </p>
-          <Button asChild>
-            <Link href={`/services/${service.id}`}>View Details</Link>
-          </Button>
         </CardFooter>
+         <div className="p-4 pt-0">
+             <Button asChild className="w-full">
+                <Link href={`/services/${service.id}`}>Book Now</Link>
+            </Button>
+         </div>
       </Card>
     </motion.div>
   );
