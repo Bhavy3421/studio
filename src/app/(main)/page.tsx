@@ -12,19 +12,24 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel"
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { getPlaceholderImage } from '@/lib/placeholder-images';
 
 export default function Home() {
   return (
     <div className="relative">
-      {/* Background Gradient and Glow */}
-      <div className="absolute top-0 left-0 w-full h-[100vh] bg-gradient-to-br from-background via-background to-primary/20 -z-10"></div>
-      <div className="absolute top-[-10rem] right-[-10rem] w-[40rem] h-[40rem] bg-accent/10 rounded-full blur-[150px] -z-10"></div>
-       <div className="absolute top-[20rem] left-[-20rem] w-[40rem] h-[40rem] bg-primary/10 rounded-full blur-[150px] -z-10"></div>
+      {/* Background Images */}
+      <div className="absolute top-0 left-0 w-full h-screen">
+        <Image
+          src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=2070&auto=format&fit=crop"
+          alt="Background Image 1"
+          layout="fill"
+          objectFit="cover"
+          className="opacity-10 -z-10"
+        />
+      </div>
 
       {/* Hero Section */}
       <section className="container mx-auto px-6 lg:px-8 py-24 md:py-32 text-center flex flex-col items-center">
-        <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter !leading-[1.1] bg-clip-text text-transparent bg-gradient-to-b from-white to-white/70">
+        <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter !leading-[1.1] bg-clip-text text-transparent bg-gradient-to-b from-foreground to-foreground/70">
           Find Trusted Local Services
           <br />
           <span className="bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">Near You</span>
@@ -48,7 +53,7 @@ export default function Home() {
         <h2 className="font-headline text-3xl md:text-4xl font-bold text-center mb-12">Why Choose JustCall?</h2>
         <div className="grid md:grid-cols-3 gap-8">
           {whyChooseUsItems.map((item, index) => (
-            <Card key={index} className="bg-white/5 border-white/10 text-center p-8">
+            <Card key={index} className="bg-card/50 text-center p-8 border-border/20">
               <h3 className="font-headline text-xl font-semibold mb-3 text-primary">{item.title}</h3>
               <p className="text-muted-foreground">{item.description}</p>
             </Card>
@@ -64,7 +69,7 @@ export default function Home() {
             {testimonials.map((testimonial, index) => (
               <CarouselItem key={index}>
                 <div className="p-1">
-                  <Card className="bg-white/5 border-white/10">
+                  <Card className="bg-card/50 border-border/20">
                     <CardContent className="flex flex-col items-center justify-center p-8 text-center">
                       <p className="text-lg italic text-foreground/90">"{testimonial.quote}"</p>
                       <div className="flex items-center gap-4 mt-6">
