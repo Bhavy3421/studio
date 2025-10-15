@@ -21,7 +21,7 @@ export function Footer() {
           <div className="col-span-1 md:col-span-2 lg:col-span-1">
             <Link href="/" className="flex items-center gap-2 text-2xl font-bold font-headline text-white">
                 <Waves className="h-7 w-7 text-primary" />
-                JustCall Local
+                JustCall
             </Link>
             <p className="mt-4 text-muted-foreground">
               Your one-stop solution for finding trusted local service professionals.
@@ -50,7 +50,7 @@ export function Footer() {
           ))}
         </div>
         <div className="mt-12 py-6 border-t border-white/10 text-center text-muted-foreground text-sm">
-          <p>&copy; {new Date().getFullYear()} JustCall Local. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} JustCall. All Rights Reserved.</p>
         </div>
       </div>
     </footer>

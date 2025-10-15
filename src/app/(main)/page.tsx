@@ -45,7 +45,7 @@ export default function Home() {
 
       {/* Why Choose Us Section */}
       <section className="container mx-auto px-6 lg:px-8 py-16">
-        <h2 className="font-headline text-3xl md:text-4xl font-bold text-center mb-12">Why Choose JustCall Local?</h2>
+        <h2 className="font-headline text-3xl md:text-4xl font-bold text-center mb-12">Why Choose JustCall?</h2>
         <div className="grid md:grid-cols-3 gap-8">
           {whyChooseUsItems.map((item, index) => (
             <Card key={index} className="bg-white/5 border-white/10 text-center p-8">

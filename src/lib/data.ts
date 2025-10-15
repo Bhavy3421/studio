@@ -150,14 +150,14 @@ export const categories = [
 
 export const testimonials = [
     {
-        quote: "JustCall Local made it so easy to find a reliable plumber. The service was quick, professional, and affordable. I'll definitely be using this app again!",
+        quote: "JustCall made it so easy to find a reliable plumber. The service was quick, professional, and affordable. I'll definitely be using this app again!",
         name: "Sarah L.",
         location: "Mumbai",
         image: getPlaceholderImage('testimonial-1'),
         dataAiHint: "woman portrait"
     },
     {
-        quote: "I needed an electrician urgently, and JustCall Local connected me with a great one in minutes. The 3D-style interface is also super cool and modern.",
+        quote: "I needed an electrician urgently, and JustCall connected me with a great one in minutes. The 3D-style interface is also super cool and modern.",
         name: "Amit R.",
         location: "Delhi",
         image: getPlaceholderImage('testimonial-2'),

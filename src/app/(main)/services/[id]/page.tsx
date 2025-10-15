@@ -95,7 +95,7 @@ export default function ServiceDetailsPage() {
             </div>
             <div className="prose prose-invert max-w-none text-muted-foreground">
               <p>Our professional {service.name.toLowerCase()} service provides top-quality workmanship for all your needs. Whether it's a small repair or a large installation, our team of experienced and verified experts is here to help.</p>
-              <p>We pride ourselves on reliability, transparency, and customer satisfaction. All our services are backed by the JustCall Local guarantee.</p>
+              <p>We pride ourselves on reliability, transparency, and customer satisfaction. All our services are backed by the JustCall guarantee.</p>
             </div>
           </div>
 

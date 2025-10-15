@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'JustCall Local',
-  description: 'Find Trusted Local Services Near You',
+  title: 'JustCall',
+  description: 'Find and book local services',
 };
 
 export default function RootLayout({

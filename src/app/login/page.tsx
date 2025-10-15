@@ -42,15 +42,15 @@ export default function LoginPage() {
       <div className="absolute bottom-[-10rem] left-[-10rem] w-[40rem] h-[40rem] bg-primary/10 rounded-full blur-[150px] -z-10"></div>
       
       <motion.div
-        initial={{ opacity: 0, scale: 0.9 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.5 }}
+        initial={{ opacity: 0, scale: 0.9, y: 50 }}
+        animate={{ opacity: 1, scale: 1, y: 0 }}
+        transition={{ duration: 0.5, type: 'spring' }}
       >
         <Card className="w-[380px] bg-card/60 backdrop-blur-xl border-white/20 shadow-2xl shadow-primary/10">
           <CardHeader className="items-center text-center">
             <Link href="/" className="flex items-center gap-2 mb-4">
               <Waves className="h-7 w-7 text-primary" />
-              <span className="font-bold font-headline text-2xl">JustCall Local</span>
+              <span className="font-bold font-headline text-2xl">JustCall</span>
             </Link>
             <CardTitle className="font-headline text-2xl">Welcome Back</CardTitle>
             <CardDescription>Enter your credentials to access your account</CardDescription>
