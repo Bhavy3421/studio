@@ -89,6 +89,42 @@
       "description": "Testimonial user 3",
       "imageUrl": "https://randomuser.me/api/portraits/women/46.jpg",
       "imageHint": "woman portrait"
+    },
+    {
+      "id": "category-home-repair",
+      "description": "Tools for home repair on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1518615456667-610113b395a1?w=400&h=400&q=80",
+      "imageHint": "repair tools"
+    },
+    {
+      "id": "category-cleaning",
+      "description": "Cleaning supplies including sprays and sponges.",
+      "imageUrl": "https://images.unsplash.com/photo-1583947215259-38e34be8751f?w=400&h=400&q=80",
+      "imageHint": "cleaning supplies"
+    },
+    {
+      "id": "category-renovation",
+      "description": "Paint brush with blue paint.",
+      "imageUrl": "https://images.unsplash.com/photo-1581093593403-5e74c84a2443?w=400&h=400&q=80",
+      "imageHint": "paint brush"
+    },
+    {
+      "id": "category-maintenance",
+      "description": "A set of wrenches and tools.",
+      "imageUrl": "https://images.unsplash.com/photo-1618866597593-5487042588ff?w=400&h=400&q=80",
+      "imageHint": "tools wrench"
+    },
+    {
+      "id": "category-outdoor",
+      "description": "Gardening tools in a garden.",
+      "imageUrl": "https://images.unsplash.com/photo-1556623334-a60039327918?w=400&h=400&q=80",
+      "imageHint": "gardening tools"
+    },
+    {
+      "id": "category-all-services",
+      "description": "A golden trophy for best service.",
+      "imageUrl": "https://images.unsplash.com/photo-1596701952878-8f352158b387?w=400&h=400&q=80",
+      "imageHint": "service award"
     }
   ]
 }

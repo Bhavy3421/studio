@@ -1,5 +1,4 @@
 import { getPlaceholderImage } from './placeholder-images';
-import { Award, Brush, Hammer, Shovel, Star, Wrench } from 'lucide-react';
 
 export type Service = {
   id: number;
@@ -14,7 +13,7 @@ export type Service = {
 
 export type Provider = {
   id: number;
-  name: string;
+  name:string;
   service: string;
   experience: string;
   rating: number;
@@ -140,12 +139,12 @@ export const providers: Provider[] = [
 ];
 
 export const categories = [
-  { name: 'Home Repair', icon: Hammer },
-  { name: 'Cleaning', icon: Wrench },
-  { name: 'Renovation', icon: Brush },
-  { name: 'Maintenance', icon: Shovel },
-  { name: 'Outdoor', icon: Star },
-  { name: 'All Services', icon: Award },
+  { name: 'Home Repair', image: getPlaceholderImage('category-home-repair'), dataAiHint: 'repair tools' },
+  { name: 'Cleaning', image: getPlaceholderImage('category-cleaning'), dataAiHint: 'cleaning supplies' },
+  { name: 'Renovation', image: getPlaceholderImage('category-renovation'), dataAiHint: 'paint brush' },
+  { name: 'Maintenance', image: getPlaceholderImage('category-maintenance'), dataAiHint: 'tools wrench' },
+  { name: 'Outdoor', image: getPlaceholderImage('category-outdoor'), dataAiHint: 'gardening tools' },
+  { name: 'All Services', image: getPlaceholderImage('category-all-services'), dataAiHint: 'service award' },
 ];
 
 export const testimonials = [

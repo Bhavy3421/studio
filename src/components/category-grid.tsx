@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { categories } from '@/lib/data';
 
@@ -37,10 +38,20 @@ export function CategoryGrid() {
           viewport={{ once: true }}
           custom={index}
         >
-          <Card className="bg-white/60 dark:bg-black/30 backdrop-blur-lg border border-gray-200 dark:border-gray-800 hover:border-primary/50 transition-all duration-300 cursor-pointer group rounded-2xl shadow-md hover:shadow-xl">
-            <CardContent className="p-6 flex flex-col items-center justify-center aspect-square">
-              <category.icon className="w-10 h-10 text-primary mb-3 transition-transform duration-300 group-hover:scale-110" />
-              <p className="font-semibold text-center text-sm md:text-base text-gray-700 dark:text-gray-300 group-hover:text-primary transition-colors duration-300">{category.name}</p>
+          <Card className="overflow-hidden bg-white/60 dark:bg-black/30 backdrop-blur-lg border border-gray-200 dark:border-gray-800 hover:border-primary/50 transition-all duration-300 cursor-pointer group rounded-2xl shadow-md hover:shadow-xl">
+            <CardContent className="p-0 flex flex-col items-center justify-center">
+              <div className="relative w-full h-32">
+                <Image
+                  src={category.image}
+                  alt={category.name}
+                  fill
+                  className="object-cover"
+                  data-ai-hint={category.dataAiHint}
+                />
+              </div>
+              <p className="font-semibold text-center text-sm md:text-base text-gray-800 dark:text-gray-200 group-hover:text-primary transition-colors duration-300 py-4">
+                {category.name}
+              </p>
             </CardContent>
           </Card>
         </motion.div>
