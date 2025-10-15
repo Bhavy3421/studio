@@ -1,3 +1,4 @@
+
 'use client';
 
 import Link from 'next/link';
@@ -40,11 +41,10 @@ export function Header() {
   }, []);
 
   const navLinks = [
-    { href: '#categories', label: 'Categories' },
-    { href: '#services', label: 'Popular Services' },
-    { href: '#how-it-works', label: 'How It Works' },
-    { href: '#faq', label: 'FAQ' },
-    { href: '#contact', label: 'Contact' },
+    { href: '/', label: 'Home' },
+    { href: '/#categories', label: 'Categories' },
+    { href: '/#services', label: 'Popular Services' },
+    { href: '/#contact', label: 'Contact' },
   ];
 
   return (
@@ -66,7 +66,8 @@ export function Header() {
               key={link.href}
               href={link.href}
               className={cn(
-                'transition-colors font-medium text-muted-foreground hover:text-primary'
+                'transition-colors font-medium text-muted-foreground hover:text-primary',
+                pathname === link.href && 'text-primary'
               )}
             >
               {link.label}
