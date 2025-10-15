@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "service-electrician",
+      "description": "An electrician working on a fuse box.",
+      "imageUrl": "https://images.unsplash.com/photo-1603791452906-bd07b1f66d2b?w=600&h=400&q=80",
+      "imageHint": "electrician services"
+    },
+    {
+      "id": "service-plumber",
+      "description": "A plumber fixing pipes under a sink.",
+      "imageUrl": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&h=400&q=80",
+      "imageHint": "plumber fixing"
+    },
+    {
+      "id": "service-cleaner",
+      "description": "A person professionally cleaning a home.",
+      "imageUrl": "https://images.unsplash.com/photo-1601597111292-2fce9f52b5f3?w=600&h=400&q=80",
+      "imageHint": "home cleaning"
+    },
+    {
+      "id": "service-carpenter",
+      "description": "A carpenter measuring a piece of wood.",
+      "imageUrl": "https://images.unsplash.com/photo-1595814465497-8459c27f422e?w=600&h=400&q=80",
+      "imageHint": "carpenter wood"
+    },
+    {
+      "id": "service-painter",
+      "description": "A painter applying a coat of white paint to a wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1558431382-27e3d3148a27?w=600&h=400&q=80",
+      "imageHint": "wall painting"
+    },
+    {
+      "id": "service-gardener",
+      "description": "A gardener trimming hedges in a sunny garden.",
+      "imageUrl": "https://images.unsplash.com/photo-1556623334-a60039327918?w=600&h=400&q=80",
+      "imageHint": "gardening service"
+    },
+    {
+      "id": "provider-rakesh",
+      "description": "Portrait of Rakesh Patel",
+      "imageUrl": "https://randomuser.me/api/portraits/men/11.jpg",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "provider-sunil",
+      "description": "Portrait of Sunil Mehta",
+      "imageUrl": "https://randomuser.me/api/portraits/men/22.jpg",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "provider-anjali",
+      "description": "Portrait of Anjali Verma",
+      "imageUrl": "https://randomuser.me/api/portraits/women/44.jpg",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "provider-deepak",
+      "description": "Portrait of Deepak Singh",
+      "imageUrl": "https://randomuser.me/api/portraits/men/33.jpg",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "provider-priya",
+      "description": "Portrait of Priya Sharma",
+      "imageUrl": "https://randomuser.me/api/portraits/women/55.jpg",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-avatar",
+      "description": "Default user avatar",
+      "imageUrl": "https://randomuser.me/api/portraits/women/68.jpg",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Testimonial user 1",
+      "imageUrl": "https://randomuser.me/api/portraits/women/34.jpg",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Testimonial user 2",
+      "imageUrl": "https://randomuser.me/api/portraits/men/45.jpg",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Testimonial user 3",
+      "imageUrl": "https://randomuser.me/api/portraits/women/46.jpg",
+      "imageHint": "woman portrait"
+    }
+  ]
 }
