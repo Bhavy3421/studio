@@ -44,8 +44,9 @@ export function CategoryGrid() {
                 <Image
                   src={category.image}
                   alt={category.name}
-                  fill
-                  className="object-cover"
+                  width={400}
+                  height={400}
+                  className="object-cover w-full h-full"
                   data-ai-hint={category.dataAiHint}
                 />
               </div>
