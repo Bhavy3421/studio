@@ -16,6 +16,7 @@ import {
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { motion } from 'framer-motion';
+import { ThemeToggle } from '../theme-toggle';
 
 export function Header() {
   const { isAuthenticated, user, logout } = useApp();
@@ -32,12 +33,12 @@ export function Header() {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5 }}
-      className="sticky top-0 z-40 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 items-center justify-between">
+      className="sticky top-0 z-40 w-full border-b border-gray-200 dark:border-gray-800 bg-white/80 dark:bg-gray-950/80 backdrop-blur-lg">
+      <div className="container flex h-20 items-center justify-between">
         <div className="flex items-center gap-8">
           <Link href="/" className="flex items-center gap-2">
-            <Waves className="h-6 w-6 text-primary" />
-            <span className="font-bold font-headline text-lg">JustCall</span>
+            <Waves className="h-7 w-7 text-primary" />
+            <span className="font-bold font-headline text-xl text-gray-800 dark:text-white">JustCall</span>
           </Link>
           <nav className="hidden md:flex items-center gap-6 text-sm">
             {navLinks.map((link) => (
@@ -45,8 +46,8 @@ export function Header() {
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  'transition-colors hover:text-foreground/80',
-                  pathname === link.href ? 'text-foreground' : 'text-foreground/60'
+                  'transition-colors font-medium text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white',
+                  pathname === link.href ? 'text-gray-900 dark:text-white' : ''
                 )}
               >
                 {link.label}
@@ -55,12 +56,13 @@ export function Header() {
           </nav>
         </div>
 
-        <div>
+        <div className="flex items-center gap-2">
+          <ThemeToggle />
           {isAuthenticated && user ? (
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <Button variant="ghost" className="relative h-8 w-8 rounded-full">
-                  <Avatar className="h-9 w-9">
+                <Button variant="ghost" className="relative h-10 w-10 rounded-full">
+                  <Avatar className="h-10 w-10">
                     <AvatarImage src={user.image} alt={user.name} />
                     <AvatarFallback>{user.name.charAt(0)}</AvatarFallback>
                   </Avatar>
