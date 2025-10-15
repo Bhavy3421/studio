@@ -40,16 +40,14 @@ export function CategoryGrid() {
         >
           <Card className="overflow-hidden bg-white/60 dark:bg-black/30 backdrop-blur-lg border border-gray-200 dark:border-gray-800 hover:border-primary/50 transition-all duration-300 cursor-pointer group rounded-2xl shadow-md hover:shadow-xl">
             <CardContent className="p-0 flex flex-col items-center justify-center">
-              <div className="relative w-full h-32">
-                <Image
-                  src={category.image}
-                  alt={category.name}
-                  width={400}
-                  height={400}
-                  className="object-cover w-full h-full"
-                  data-ai-hint={category.dataAiHint}
-                />
-              </div>
+              <Image
+                src={category.image}
+                alt={category.name}
+                width={400}
+                height={400}
+                className="object-cover w-full h-auto aspect-square"
+                data-ai-hint={category.dataAiHint}
+              />
               <p className="font-semibold text-center text-sm md:text-base text-gray-800 dark:text-gray-200 group-hover:text-primary transition-colors duration-300 py-4">
                 {category.name}
               </p>
