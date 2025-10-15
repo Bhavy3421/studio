@@ -1,4 +1,3 @@
-
 import { getPlaceholderImage } from './placeholder-images';
 
 export type Service = {

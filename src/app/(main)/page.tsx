@@ -1,4 +1,3 @@
-
 'use client';
 
 import Image from 'next/image';
@@ -32,6 +31,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion"
 import { Input } from '@/components/ui/input';
+import { AIAssistant } from '@/components/ai-assistant';
 
 const sectionVariants = {
   hidden: { opacity: 0, y: 50 },
@@ -346,6 +346,7 @@ export default function Home() {
           </div>
         </motion.section>
       </main>
+      <AIAssistant />
     </div>
   );
 }
