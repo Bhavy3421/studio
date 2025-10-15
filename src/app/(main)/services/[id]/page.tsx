@@ -2,7 +2,7 @@
 
 import { useParams, useRouter } from 'next/navigation';
 import Image from 'next/image';
-import { Star, Zap, Clock, Shield } from 'lucide-react';
+import { Star, Zap, Clock, Shield, ArrowLeft } from 'lucide-react';
 import { services } from '@/lib/data';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -67,6 +67,12 @@ export default function ServiceDetailsPage() {
       </div>
 
       <div className="container mx-auto px-6 lg:px-8 py-12">
+        <div className="mb-8">
+            <Button variant="outline" onClick={() => router.back()}>
+                <ArrowLeft className="mr-2 h-4 w-4" />
+                Go Back
+            </Button>
+        </div>
         <div className="grid md:grid-cols-3 gap-8">
           <div className="md:col-span-2">
             <h2 className="font-headline text-3xl font-bold mb-6">Service Details</h2>
